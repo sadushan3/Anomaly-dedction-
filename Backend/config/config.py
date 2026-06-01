@@ -43,6 +43,10 @@ class Settings(BaseSettings):
 
     DIGITAL_TWIN_WINDOW_SIZE: int = 50
     DIGITAL_TWIN_MODEL_FILE: str = "best_lstm_twin.keras"
+    DIGITAL_TWIN_EPOCHS: int = 8
+    DIGITAL_TWIN_BATCH_SIZE: int = 64
+    DIGITAL_TWIN_LEARNING_RATE: float = 0.001
+    DIGITAL_TWIN_DROPOUT: float = 0.2
 
     RESIDUAL_ALIGNMENT_WINDOW: int = 50
     RESIDUAL_ANOMALY_PERCENTILE: int = 99
